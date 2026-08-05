@@ -5,18 +5,19 @@ const db = new PrismaClient()
 async function main() {
   // Skills from CV
   const skills = [
-    { name: 'Python', level: 85, category: 'Languages', order: 1 },
-    { name: 'SQL', level: 75, category: 'Languages', order: 2 },
-    { name: 'Linux (Kali / Ubuntu)', level: 80, category: 'Tools', order: 3 },
-    { name: 'Wireshark', level: 72, category: 'Tools', order: 4 },
-    { name: 'Nmap', level: 70, category: 'Tools', order: 5 },
-    { name: 'Gen AI / LLMs', level: 78, category: 'AI & Security', order: 6 },
-    { name: 'Cybersecurity Fundamentals', level: 82, category: 'AI & Security', order: 7 },
-    { name: 'Ethical Hacking', level: 76, category: 'AI & Security', order: 8 },
-    { name: 'Vulnerability Assessment', level: 74, category: 'AI & Security', order: 9 },
-    { name: 'API Integration (AI)', level: 77, category: 'AI & Security', order: 10 },
-    { name: 'Cloud Deployment (Replit)', level: 68, category: 'Tools', order: 11 },
-    { name: 'Incident Response', level: 65, category: 'AI & Security', order: 12 },
+    { name: 'Wireshark', level: 72, category: 'Tools', order: 1 },
+    { name: 'Nmap', level: 70, category: 'Tools', order: 2 },
+    { name: 'Vulnerability Assessment', level: 74, category: 'AI & Security', order: 3 },
+    { name: 'Flask', level: 73, category: 'Languages', order: 4 },
+    { name: 'SQL', level: 75, category: 'Languages', order: 5 },
+    { name: 'Python', level: 85, category: 'Languages', order: 6 },
+    { name: 'Linux (Kali / Ubuntu)', level: 80, category: 'Tools', order: 7 },
+    { name: 'Gen AI / LLMs', level: 78, category: 'AI & Security', order: 8 },
+    { name: 'Cybersecurity Fundamentals', level: 82, category: 'AI & Security', order: 9 },
+    { name: 'Ethical Hacking', level: 76, category: 'AI & Security', order: 10 },
+    { name: 'API Integration (AI)', level: 77, category: 'AI & Security', order: 11 },
+    { name: 'Cloud Deployment (Replit)', level: 68, category: 'Tools', order: 12 },
+    { name: 'Incident Response', level: 65, category: 'AI & Security', order: 13 },
   ]
 
   for (const skill of skills) {
