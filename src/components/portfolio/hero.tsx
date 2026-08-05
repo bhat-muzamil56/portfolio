@@ -74,6 +74,18 @@ export function Hero() {
           my skills and contribute to organizational growth.
         </motion.p>
 
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.35 }}
+          className="mb-10"
+        >
+          <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-medium text-sm">
+            <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
+            Available for Internship &amp; Full-Time Opportunities
+          </span>
+        </motion.div>
+
         {/* CTA Buttons */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
