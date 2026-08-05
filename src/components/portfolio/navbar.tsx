@@ -14,6 +14,7 @@ import {
 
 const navLinks = [
   { label: 'About', href: '#about' },
+  { label: 'Languages', href: '#languages' },
   { label: 'Skills', href: '#skills' },
   { label: 'Tech Stack', href: '#techstack' },
   { label: 'Projects', href: '#projects' },

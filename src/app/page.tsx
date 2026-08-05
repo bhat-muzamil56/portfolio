@@ -3,6 +3,7 @@
 import { Navbar } from '@/components/portfolio/navbar'
 import { Hero } from '@/components/portfolio/hero'
 import { About } from '@/components/portfolio/about'
+import { Languages } from '@/components/portfolio/languages'
 import { Achievements } from '@/components/portfolio/achievements'
 import { Skills } from '@/components/portfolio/skills'
 import { TechStack } from '@/components/portfolio/techstack'
@@ -18,6 +19,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
+        <Languages />
         <Achievements />
         <Skills />
         <TechStack />
