@@ -114,7 +114,7 @@ export function Contact() {
                   <div>
                     <h3 className="font-medium text-sm">Email</h3>
                     <p className="text-sm text-muted-foreground mt-1">
-                      hello@muzamil.dev
+                      inanbhat56@gmail.com
                     </p>
                   </div>
                 </div>
