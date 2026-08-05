@@ -4,9 +4,9 @@ import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { Progress } from '@/components/ui/progress'
 import {
-  Monitor,
-  Server,
+  Code2,
   Wrench,
+  Shield,
 } from 'lucide-react'
 import {
   Tabs,
@@ -23,9 +23,9 @@ type Skill = {
   order: number
 }
 
-const categoryConfig: Record<string, { icon: typeof Monitor; label: string }> = {
-  Frontend: { icon: Monitor, label: 'Frontend' },
-  Backend: { icon: Server, label: 'Backend' },
+const categoryConfig: Record<string, { icon: typeof Code2; label: string }> = {
+  Languages: { icon: Code2, label: 'Languages' },
+  'AI & Security': { icon: Shield, label: 'AI & Security' },
   Tools: { icon: Wrench, label: 'Tools' },
 }
 
@@ -62,8 +62,8 @@ export function Skills() {
           </h2>
           <div className="w-16 h-1 bg-primary rounded-full" />
           <p className="text-muted-foreground mt-4 max-w-xl">
-            Technologies and tools I use to bring ideas to life. Constantly learning
-            and expanding my toolkit.
+            Technical skills I&apos;ve developed through my education, projects,
+            internships, and self-learning. Always expanding my knowledge.
           </p>
         </motion.div>
 

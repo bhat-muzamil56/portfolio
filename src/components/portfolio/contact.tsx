@@ -125,7 +125,7 @@ export function Contact() {
                   <div>
                     <h3 className="font-medium text-sm">Phone</h3>
                     <p className="text-sm text-muted-foreground mt-1">
-                      +6005887024
+                      +91 6005887024
                     </p>
                   </div>
                 </div>

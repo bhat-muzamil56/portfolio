@@ -1,29 +1,29 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Code2, Palette, Zap, Users } from 'lucide-react'
+import { Shield, Brain, Code2, GraduationCap } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
 
 const highlights = [
   {
+    icon: Shield,
+    title: 'Cybersecurity',
+    description: 'Skilled in ethical hacking, vulnerability assessment, network scanning with Wireshark & Nmap, and incident response.',
+  },
+  {
+    icon: Brain,
+    title: 'AI & Gen AI',
+    description: 'Hands-on experience integrating AI APIs, building AI-powered applications, and leveraging generative AI for real-world solutions.',
+  },
+  {
     icon: Code2,
-    title: 'Clean Code',
-    description: 'I write maintainable, well-structured code that scales.',
+    title: 'Python Development',
+    description: 'Strong Python fundamentals with experience in data structures, API integration, secure coding, and backend development.',
   },
   {
-    icon: Palette,
-    title: 'Design Focused',
-    description: 'Every pixel matters. I craft interfaces that look and feel great.',
-  },
-  {
-    icon: Zap,
-    title: 'Performance',
-    description: 'Optimized for speed — because every millisecond counts.',
-  },
-  {
-    icon: Users,
-    title: 'User Centric',
-    description: 'Built with real users in mind, tested with real feedback.',
+    icon: GraduationCap,
+    title: 'Continuous Learner',
+    description: 'Pursuing B.Tech CSE with multiple certifications from Intel, Deloitte, TATA, and University of Maryland in cybersecurity & AI.',
   },
 ]
 
@@ -55,30 +55,30 @@ export function About() {
             className="space-y-5"
           >
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I&apos;m a passionate Full-Stack Developer with over 7 years of experience
-              building web applications that make a difference. My journey started
-              with curiosity about how the web works, and it has evolved into a
-              career I truly love.
+              I&apos;m Muzamil Arshid, a B.Tech Computer Science & Engineering student at
+              Nehru Institute of Engineering and Technology, Coimbatore (Anna University).
+              My passion lies at the intersection of cybersecurity, artificial intelligence,
+              and software development.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              I specialize in the React ecosystem — Next.js, TypeScript, and
-              Node.js — but I&apos;m always exploring new technologies and pushing
-              the boundaries of what&apos;s possible on the web. I believe great
-              software comes from a deep understanding of both the technical and
-              human sides of development.
+              I have hands-on experience with tools like Wireshark and Nmap for security
+              testing, and I&apos;ve built projects including an AI-powered education assistant
+              and a secure password manager. I completed a cybersecurity internship at
+              CODTECH IT Solutions where I learned ethical hacking methodologies, network
+              scanning, and vulnerability assessment.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              When I&apos;m not coding, you can find me contributing to open-source
-              projects, writing technical blog posts, or exploring the latest
-              in AI and machine learning. I&apos;m a strong advocate for
-              accessibility, performance, and developer experience.
+              I hold multiple certifications from organizations like Intel, Deloitte, TATA,
+              and the University of Maryland, covering topics from ethical hacking to AI
+              for entrepreneurship. I&apos;m always eager to learn, grow, and take on new
+              challenges in the IT and cybersecurity domain.
             </p>
 
             <div className="grid grid-cols-3 gap-4 pt-4">
               {[
-                { number: '7+', label: 'Years Exp.' },
-                { number: '50+', label: 'Projects' },
-                { number: '30+', label: 'Happy Clients' },
+                { number: '8+', label: 'Certifications' },
+                { number: '2', label: 'Projects' },
+                { number: '1', label: 'Internship' },
               ].map((stat) => (
                 <div key={stat.label} className="text-center p-4 rounded-xl bg-accent/50">
                   <div className="text-2xl font-bold text-primary">{stat.number}</div>

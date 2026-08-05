@@ -199,7 +199,7 @@ export function Projects() {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-            Featured{' '}
+            My{' '}
             <span className="text-primary">Projects</span>
           </h2>
           <div className="w-16 h-1 bg-primary rounded-full" />

@@ -26,7 +26,7 @@ export function Hero() {
         >
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">
             <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-            Available for new opportunities
+            Open to internships & entry-level roles
           </span>
         </motion.div>
 
@@ -48,7 +48,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-xl sm:text-2xl md:text-3xl text-muted-foreground font-light mb-6"
         >
-          Full-Stack Developer
+          Cybersecurity & AI Enthusiast
         </motion.p>
 
         {/* Location */}
@@ -59,7 +59,7 @@ export function Hero() {
           className="flex items-center justify-center gap-2 text-muted-foreground mb-8"
         >
           <MapPin className="w-4 h-4" />
-          <span className="text-sm">San Francisco, CA</span>
+          <span className="text-sm">Pulwama, J&K, India</span>
         </motion.div>
 
         {/* Description */}
@@ -69,9 +69,9 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          I build modern, performant web applications with a focus on clean code,
-          great user experience, and scalable architecture. Passionate about
-          turning complex problems into elegant solutions.
+          B.Tech CSE student passionate about cybersecurity, ethical hacking,
+          AI, and Python development. Seeking entry-level opportunities to apply
+          my skills and contribute to organizational growth.
         </motion.p>
 
         {/* CTA Buttons */}

@@ -15,14 +15,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MUZAMIL ARSHID | Full-Stack Developer Portfolio",
+  title: "MUZAMIL ARSHID | Cybersecurity & AI Portfolio",
   description:
-    "Full-Stack Developer specializing in React, Next.js, TypeScript, and Node.js. Building modern, performant web applications.",
+    "B.Tech CSE student passionate about cybersecurity, AI, and Python. Seeking entry-level opportunities in IT and cybersecurity.",
   keywords: [
-    "Full-Stack Developer",
-    "React",
-    "Next.js",
-    "TypeScript",
+    "Cybersecurity",
+    "AI",
+    "Python",
+    "Ethical Hacking",
     "Portfolio",
   ],
   authors: [{ name: "MUZAMIL ARSHID" }],
