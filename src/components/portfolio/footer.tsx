@@ -53,7 +53,7 @@ export function Footer() {
           {/* Social Links */}
           <div className="flex justify-end gap-3">
             {[
-              { icon: Github, href: 'https://github.com', label: 'GitHub' },
+              { icon: Github, href: 'https://github.com/bhat-muzamil56', label: 'GitHub' },
               { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
               { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
             ].map(({ icon: Icon, href, label }) => (

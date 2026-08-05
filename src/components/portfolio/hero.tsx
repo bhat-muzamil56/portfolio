@@ -106,9 +106,9 @@ export function Hero() {
           className="flex items-center justify-center gap-4"
         >
           {[
-            { icon: Github, href: 'https://github.com', label: 'GitHub' },
+            { icon: Github, href: 'https://github.com/bhat-muzamil56', label: 'GitHub' },
             { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-            { icon: Mail, href: 'mailto:hello@johndoe.com', label: 'Email' },
+            { icon: Mail, href: 'mailto:inanbhat56@gmail.com', label: 'Email' },
           ].map(({ icon: Icon, href, label }) => (
             <a
               key={label}
