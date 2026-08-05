@@ -48,7 +48,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-xl sm:text-2xl md:text-3xl text-muted-foreground font-light mb-6"
         >
-          Cybersecurity & AI Enthusiast
+          Cybersecurity | Python Developer | AI Enthusiast
         </motion.p>
 
         {/* Location */}
