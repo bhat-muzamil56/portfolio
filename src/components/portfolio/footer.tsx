@@ -1,6 +1,6 @@
 'client'
 
-import { Terminal, Heart, Github, Linkedin, Twitter } from 'lucide-react'
+import { Terminal, Github, Linkedin, Twitter } from 'lucide-react'
 import { Separator } from '@/components/ui/separator'
 
 export function Footer() {
@@ -78,7 +78,7 @@ export function Footer() {
             &copy; {currentYear} MUZAMIL ARSHID. All rights reserved.
           </p>
           <p className="flex items-center gap-1">
-            Built with <Heart className="w-3.5 h-3.5 text-primary fill-primary" /> using Next.js & Tailwind CSS
+            Designed & Developed by Muzamil Arshid
           </p>
         </div>
       </div>
