@@ -15,6 +15,22 @@ import {
   TabsTrigger,
 } from '@/components/ui/tabs'
 
+const skillIcons: Record<string, string> = {
+  'Python': '🐍',
+  'Flask': '🌶️',
+  'SQL': '🗄️',
+  'Wireshark': '📡',
+  'Nmap': '🔍',
+  'Linux (Kali / Ubuntu)': '🐧',
+  'Vulnerability Assessment': '🛡️',
+  'Gen AI / LLMs': '🤖',
+  'Cybersecurity Fundamentals': '🔐',
+  'Ethical Hacking': '⚔️',
+  'API Integration (AI)': '🤖',
+  'Cloud Deployment (Replit)': '☁️',
+  'Incident Response': '🚨',
+}
+
 type Skill = {
   id: string
   name: string
@@ -113,6 +129,7 @@ export function Skills() {
                       >
                         <div className="flex items-center justify-between mb-2">
                           <span className="text-sm font-medium group-hover:text-primary transition-colors">
+                            <span className="mr-2">{skillIcons[skill.name] || '💻'}</span>
                             {skill.name}
                           </span>
                           <span className="text-xs text-muted-foreground font-mono">
