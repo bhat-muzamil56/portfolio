@@ -63,7 +63,7 @@ export function Navbar() {
           <Terminal className="w-5 h-5 text-primary" />
           <span>
             <span className="text-primary">{'<'}</span>
-            JohnDoe
+            Muzamil
             <span className="text-primary">{' />'}</span>
           </span>
         </a>

@@ -38,7 +38,7 @@ export function Hero() {
           className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-4"
         >
           Hi, I&apos;m{' '}
-          <span className="text-primary">John Doe</span>
+          <span className="text-primary">MUZAMIL ARSHID</span>
         </motion.h1>
 
         {/* Title */}

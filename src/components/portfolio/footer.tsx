@@ -19,7 +19,7 @@ export function Footer() {
               <Terminal className="w-5 h-5 text-primary" />
               <span>
                 <span className="text-primary">{'<'}</span>
-                JohnDoe
+                Muzamil
                 <span className="text-primary">{' />'}</span>
               </span>
             </a>
@@ -75,7 +75,7 @@ export function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
           <p>
-            &copy; {currentYear} John Doe. All rights reserved.
+            &copy; {currentYear} MUZAMIL ARSHID. All rights reserved.
           </p>
           <p className="flex items-center gap-1">
             Built with <Heart className="w-3.5 h-3.5 text-primary fill-primary" /> using Next.js & Tailwind CSS

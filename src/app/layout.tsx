@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "John Doe | Full-Stack Developer Portfolio",
+  title: "MUZAMIL ARSHID | Full-Stack Developer Portfolio",
   description:
     "Full-Stack Developer specializing in React, Next.js, TypeScript, and Node.js. Building modern, performant web applications.",
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "TypeScript",
     "Portfolio",
   ],
-  authors: [{ name: "John Doe" }],
+  authors: [{ name: "MUZAMIL ARSHID" }],
   icons: {
     icon: "/logo.svg",
   },
