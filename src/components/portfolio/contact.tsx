@@ -17,7 +17,7 @@ import {
   FormMessage,
 } from '@/components/ui/form'
 import { Card, CardContent } from '@/components/ui/card'
-import { Mail, Phone, Send, CheckCircle2, Loader2 } from 'lucide-react'
+import { Mail, Phone, Send, CheckCircle2, Loader2, CircleDot } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
 
 const contactSchema = z.object({
@@ -139,6 +139,18 @@ export function Contact() {
                       Usually within 24 hours
                     </p>
                   </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-primary/20 bg-primary/5">
+              <CardContent className="p-5 flex items-center gap-4">
+                <div className="relative flex items-center justify-center shrink-0">
+                  <CircleDot className="w-5 h-5 text-green-500" />
+                </div>
+                <div>
+                  <p className="text-xs text-muted-foreground font-medium uppercase tracking-wider">Current Status</p>
+                  <p className="text-sm font-semibold text-primary mt-0.5">Open to Internship Opportunities</p>
                 </div>
               </CardContent>
             </Card>
