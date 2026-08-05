@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowDown, Github, Linkedin, Mail, MapPin } from 'lucide-react'
+import { ArrowDown, Download, Github, Linkedin, Mail, MapPin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 export function Hero() {
@@ -87,6 +87,17 @@ export function Hero() {
             asChild
           >
             <a href="#projects">View My Work</a>
+          </Button>
+          <Button
+            variant="outline"
+            size="lg"
+            className="px-8 gap-2"
+            asChild
+          >
+            <a href="/Muzamil_Arshid_Resume.pdf" download>
+              <Download className="w-4 h-4" />
+              Download Resume
+            </a>
           </Button>
           <Button
             variant="outline"
