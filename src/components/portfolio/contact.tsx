@@ -17,7 +17,7 @@ import {
   FormMessage,
 } from '@/components/ui/form'
 import { Card, CardContent } from '@/components/ui/card'
-import { Mail, Phone, Send, CheckCircle2, Loader2, CircleDot } from 'lucide-react'
+import { Mail, Phone, Send, CheckCircle2, Loader2, CircleDot, Github, Linkedin, MapPin } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
 
 const contactSchema = z.object({
@@ -131,12 +131,39 @@ export function Contact() {
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                    <Mail className="w-5 h-5 text-primary" />
+                    <Github className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-medium text-sm">Response Time</h3>
+                    <h3 className="font-medium text-sm">GitHub</h3>
+                    <a
+                      href="https://github.com/bhat-muzamil56"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-muted-foreground mt-1 hover:text-primary transition-colors"
+                    >
+                      github.com/bhat-muzamil56
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                    <Linkedin className="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="font-medium text-sm">LinkedIn</h3>
                     <p className="text-sm text-muted-foreground mt-1">
-                      Usually within 24 hours
+                      [LinkedIn Profile URL]
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                    <MapPin className="w-5 h-5 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="font-medium text-sm">Location</h3>
+                    <p className="text-sm text-muted-foreground mt-1">
+                      Pulwama, J&amp;K, India
                     </p>
                   </div>
                 </div>

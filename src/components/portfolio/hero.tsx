@@ -10,74 +10,65 @@ export function Hero() {
       id="hero"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* Animated background gradient */}
+      {/* Animated background gradient blobs */}
       <div className="absolute inset-0 -z-10">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-primary/5 rounded-full blur-[100px] animate-pulse [animation-delay:1s]" />
+        {/* Blue-purple gradient blob top-left */}
+        <div className="absolute top-1/4 left-1/6 w-[500px] h-[500px] bg-blue-600/8 rounded-full blur-[150px] animate-pulse" />
+        {/* Purple gradient blob bottom-right */}
+        <div className="absolute bottom-1/4 right-1/6 w-[400px] h-[400px] bg-purple-600/8 rounded-full blur-[120px] animate-pulse [animation-delay:2s]" />
+        {/* Subtle center glow */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-indigo-500/5 rounded-full blur-[100px]" />
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="mb-6"
-        >
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">
-            <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-            Open to internships & entry-level roles
-          </span>
-        </motion.div>
-
         {/* Name */}
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-4"
+          transition={{ duration: 0.6 }}
+          className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-5"
         >
-          Hi, I&apos;m{' '}
-          <span className="text-primary">MUZAMIL ARSHID</span>
+          <span className="text-primary">Muzamil</span> Arshid
         </motion.h1>
 
         {/* Title */}
         <motion.p
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-xl sm:text-2xl md:text-3xl text-muted-foreground font-light mb-6"
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="text-lg sm:text-xl md:text-2xl text-muted-foreground font-medium mb-6 tracking-wide"
         >
-          Cybersecurity | Python Developer | AI Enthusiast
+          Computer Science Student | Full-Stack Developer | AI &amp; Cloud Enthusiast
         </motion.p>
 
         {/* Location */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.25 }}
+          transition={{ duration: 0.6, delay: 0.15 }}
           className="flex items-center justify-center gap-2 text-muted-foreground mb-8"
         >
           <MapPin className="w-4 h-4" />
-          <span className="text-sm">Pulwama, J&K, India</span>
+          <span className="text-sm">Pulwama, J&amp;K, India</span>
         </motion.div>
 
-        {/* Description */}
+        {/* Introduction */}
         <motion.p
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed"
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed"
         >
-          B.Tech CSE student passionate about cybersecurity, ethical hacking,
-          AI, and Python development. Seeking entry-level opportunities to apply
-          my skills and contribute to organizational growth.
+          B.Tech CSE student passionate about cybersecurity, artificial intelligence,
+          and full-stack development. Seeking opportunities to apply my skills and
+          contribute to meaningful projects.
         </motion.p>
 
+        {/* Availability Badge */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.35 }}
+          transition={{ duration: 0.6, delay: 0.25 }}
           className="mb-10"
         >
           <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-medium text-sm">
@@ -88,9 +79,9 @@ export function Hero() {
 
         {/* CTA Buttons */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"
         >
           <Button
@@ -98,7 +89,7 @@ export function Hero() {
             className="bg-primary text-primary-foreground hover:bg-primary/90 px-8"
             asChild
           >
-            <a href="#projects">View My Work</a>
+            <a href="#projects">View My Projects</a>
           </Button>
           <Button
             variant="outline"
@@ -106,7 +97,7 @@ export function Hero() {
             className="px-8 gap-2"
             asChild
           >
-            <a href="/Muzamil_Arshid_Resume.pdf" download>
+            <a href="/resume.pdf" download>
               <Download className="w-4 h-4" />
               Download Resume
             </a>
@@ -117,7 +108,7 @@ export function Hero() {
             className="px-8"
             asChild
           >
-            <a href="#contact">Get In Touch</a>
+            <a href="#contact">Contact Me</a>
           </Button>
         </motion.div>
 
@@ -125,12 +116,12 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.5 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
           className="flex items-center justify-center gap-4"
         >
           {[
             { icon: Github, href: 'https://github.com/bhat-muzamil56', label: 'GitHub' },
-            { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
+            { icon: Linkedin, href: '#', label: 'LinkedIn' },
             { icon: Mail, href: 'mailto:inanbhat56@gmail.com', label: 'Email' },
           ].map(({ icon: Icon, href, label }) => (
             <a

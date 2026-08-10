@@ -1,24 +1,28 @@
 ---
 Task ID: 1
 Agent: Main Agent
-Task: Build full-stack portfolio website with Next.js, Prisma, and shadcn/ui
+Task: Major portfolio overhaul - 11 sections updated/created
 
 Work Log:
-- Initialized fullstack dev environment
-- Created Prisma schema with 5 models: Project, Skill, Experience, ContactMessage, VisitorStat
-- Pushed schema to SQLite database and generated Prisma client
-- Seeded database with 6 projects, 12 skills, 4 experiences
-- Created 5 API routes: GET /api/projects, GET /api/skills, GET /api/experiences, POST /api/contact, POST/GET /api/visitor
-- Updated layout.tsx with ThemeProvider (next-themes) for dark/light mode
-- Customized globals.css with emerald accent theme (both light and dark variants)
-- Built 7 portfolio components: Navbar, Hero, About, Skills, Projects, Experience, Contact, Footer
-- Fixed lint errors (JSX comment syntax, setState-in-effect rule)
-- All lint checks pass cleanly
-- Browser verification confirmed: all 8 sections render, all 4 interactive features work, zero errors
+- Read all existing files to understand full project state
+- Updated globals.css: shifted primary color from emerald to blue-purple (oklch hue 260), dark mode now uses navy base (oklch 0.13 0.02 265), added subtle grid pattern for dark mode, added .glass utility for glassmorphism, updated scrollbar and selection colors
+- Rewrote hero.tsx: new name format "Muzamil Arshid", subtitle "Computer Science Student | Full-Stack Developer | AI & Cloud Enthusiast", blue/purple gradient blobs background, resume path changed to /resume.pdf, buttons: View My Projects, Download Resume, Contact Me, LinkedIn placeholder (#), kept GitHub and Email
+- Rewrote skills.tsx: replaced tabbed progress bars with 5 category cards (Programming, Web Development, Cloud & Database, Cybersecurity & Networking, AI), each skill shown as chip/badge with emoji icon, no fake expertise levels, color-coded category icons
+- Rewrote projects.tsx: static project data (no longer fetched from API), 3 cards (Smart E-Learning Platform + 2 placeholders), gradient preview area, GitHub/Live Demo buttons, hover lift animation, removed Dialog/details modal
+- Created education.tsx: timeline with single placeholder entry, supports CGPA/coursework/highlights fields, GraduationCap icon
+- Created certifications.tsx: 3 placeholder cards, each with name/issuer/date/credential ID/View Certificate button, Award icon
+- Updated navbar.tsx: 9 links (Home, About, Skills, Projects, Education, Certifications, Achievements, Languages, Contact)
+- Updated page.tsx: Hero > About > Skills > Projects > Education > Certifications > Achievements > Languages > Contact (removed Experience + TechStack)
+- Updated contact.tsx: added GitHub, LinkedIn (placeholder), Location fields; kept form + status card
+- Updated prisma/seed.ts: 3 projects matching new static data
+- Preserved: about.tsx, achievements.tsx, languages.tsx, footer.tsx, contact form backend, all API routes, dark/light mode, Framer Motion animations
+- Production build: zero errors
 
 Stage Summary:
-- Full-stack portfolio website complete and verified
-- Frontend: Next.js 16, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion animations
-- Backend: 5 API routes with Prisma ORM and SQLite database
-- Features: dark/light theme, responsive design, contact form with validation, animated timeline, tabbed skills, project detail dialogs
-- All sections verified via browser testing with 0 errors
+- All 11 requested changes implemented
+- Build passes with zero errors
+- Existing features (About, Achievements, Languages, Contact form, Footer, dark/light mode) preserved intact
+- Old components (experience.tsx, techstack.tsx) removed from page but files kept for reference
+- Education and Certifications use editable placeholders as requested
+- Resume points to /resume.pdf (user needs to place file in public/)
+- LinkedIn URLs are placeholders (# or [LinkedIn Profile URL]) as requested

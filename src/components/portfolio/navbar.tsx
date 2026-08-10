@@ -13,12 +13,14 @@ import {
 } from 'lucide-react'
 
 const navLinks = [
+  { label: 'Home', href: '#hero' },
   { label: 'About', href: '#about' },
-  { label: 'Languages', href: '#languages' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Tech Stack', href: '#techstack' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Experience', href: '#experience' },
+  { label: 'Education', href: '#education' },
+  { label: 'Certifications', href: '#certifications' },
+  { label: 'Achievements', href: '#achievements' },
+  { label: 'Languages', href: '#languages' },
   { label: 'Contact', href: '#contact' },
 ]
 

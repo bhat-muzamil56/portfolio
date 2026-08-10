@@ -3,12 +3,12 @@
 import { Navbar } from '@/components/portfolio/navbar'
 import { Hero } from '@/components/portfolio/hero'
 import { About } from '@/components/portfolio/about'
-import { Languages } from '@/components/portfolio/languages'
-import { Achievements } from '@/components/portfolio/achievements'
 import { Skills } from '@/components/portfolio/skills'
-import { TechStack } from '@/components/portfolio/techstack'
 import { Projects } from '@/components/portfolio/projects'
-import { Experience } from '@/components/portfolio/experience'
+import { Education } from '@/components/portfolio/education'
+import { Certifications } from '@/components/portfolio/certifications'
+import { Achievements } from '@/components/portfolio/achievements'
+import { Languages } from '@/components/portfolio/languages'
 import { Contact } from '@/components/portfolio/contact'
 import { Footer } from '@/components/portfolio/footer'
 
@@ -19,12 +19,12 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
-        <Languages />
-        <Achievements />
         <Skills />
-        <TechStack />
         <Projects />
-        <Experience />
+        <Education />
+        <Certifications />
+        <Achievements />
+        <Languages />
         <Contact />
       </main>
       <Footer />
