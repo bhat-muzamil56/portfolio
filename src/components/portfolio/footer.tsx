@@ -1,4 +1,4 @@
-'client'
+'use client'
 
 import { Terminal, Github, Linkedin, Twitter } from 'lucide-react'
 import { Separator } from '@/components/ui/separator'
