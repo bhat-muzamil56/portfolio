@@ -15,24 +15,45 @@ type Certification = {
 
 const certifications: Certification[] = [
   {
-    name: '[Certification Name]',
-    issuer: '[Issuing Organization]',
-    date: '[Month, Year]',
-    credentialId: '[Credential ID]',
+    name: 'Cybersecurity for Everyone',
+    issuer: 'University of Maryland',
+    date: '2024',
+    credentialId: 'See Certificate',
     certificateUrl: '#',
   },
   {
-    name: '[Certification Name]',
-    issuer: '[Issuing Organization]',
-    date: '[Month, Year]',
-    credentialId: '[Credential ID]',
+    name: 'AI for Entrepreneurship',
+    issuer: 'Intel',
+    date: '2024',
+    credentialId: 'See Certificate',
     certificateUrl: '#',
   },
   {
-    name: '[Certification Name]',
-    issuer: '[Issuing Organization]',
-    date: '[Month, Year]',
-    credentialId: '[Credential ID]',
+    name: 'AI for All',
+    issuer: 'Intel',
+    date: '2024',
+    credentialId: 'See Certificate',
+    certificateUrl: '#',
+  },
+  {
+    name: 'Cyber Simulation',
+    issuer: 'Deloitte',
+    date: '2024',
+    credentialId: 'See Certificate',
+    certificateUrl: '#',
+  },
+  {
+    name: 'Cybersecurity Analyst',
+    issuer: 'TATA',
+    date: '2024',
+    credentialId: 'See Certificate',
+    certificateUrl: '#',
+  },
+  {
+    name: 'Ethical Hacking Principles',
+    issuer: 'CODTECH IT Solutions',
+    date: '2024',
+    credentialId: 'See Certificate',
     certificateUrl: '#',
   },
 ]
@@ -74,28 +95,10 @@ export function Certifications() {
                     <Award className="w-5 h-5 text-primary" />
                   </div>
                   <h3 className="font-semibold mb-1">{cert.name}</h3>
-                  <p className="text-sm text-primary font-medium mb-2">{cert.issuer}</p>
-                  <p className="text-xs text-muted-foreground mb-1">{cert.date}</p>
-                  <p className="text-xs text-muted-foreground mb-4">
-                    Credential ID: {cert.credentialId}
+                  <p className="text-sm text-primary font-medium mb-1">{cert.issuer}</p>
+                  <p className="text-xs text-muted-foreground">
+                    {cert.date}
                   </p>
-                  <div className="mt-auto">
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      className="w-full gap-1.5"
-                      asChild
-                    >
-                      <a
-                        href={cert.certificateUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        <ExternalLink className="w-3.5 h-3.5" />
-                        View Certificate
-                      </a>
-                    </Button>
-                  </div>
                 </CardContent>
               </Card>
             </motion.div>

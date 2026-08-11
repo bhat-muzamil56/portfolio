@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowDown, Download, Github, Linkedin, Mail, MapPin } from 'lucide-react'
+import { ArrowDown, Download, Github, Mail, MapPin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 export function Hero() {
@@ -38,7 +38,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-lg sm:text-xl md:text-2xl text-muted-foreground font-medium mb-6 tracking-wide"
         >
-          Computer Science Student | Full-Stack Developer | AI &amp; Cloud Enthusiast
+          Cybersecurity | Python Developer | AI Enthusiast
         </motion.p>
 
         {/* Location */}
@@ -119,22 +119,22 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="flex items-center justify-center gap-4"
         >
-          {[
-            { icon: Github, href: 'https://github.com/bhat-muzamil56', label: 'GitHub' },
-            { icon: Linkedin, href: '#', label: 'LinkedIn' },
-            { icon: Mail, href: 'mailto:inanbhat56@gmail.com', label: 'Email' },
-          ].map(({ icon: Icon, href, label }) => (
-            <a
-              key={label}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-3 rounded-full bg-accent hover:bg-primary/10 hover:text-primary text-muted-foreground transition-all duration-200 hover:scale-110"
-              aria-label={label}
-            >
-              <Icon className="w-5 h-5" />
-            </a>
-          ))}
+          <a
+            href="https://github.com/bhat-muzamil56"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-3 rounded-full bg-accent hover:bg-primary/10 hover:text-primary text-muted-foreground transition-all duration-200 hover:scale-110"
+            aria-label="GitHub"
+          >
+            <Github className="w-5 h-5" />
+          </a>
+          <a
+            href="mailto:inanbhat56@gmail.com"
+            className="p-3 rounded-full bg-accent hover:bg-primary/10 hover:text-primary text-muted-foreground transition-all duration-200 hover:scale-110"
+            aria-label="Email"
+          >
+            <Mail className="w-5 h-5" />
+          </a>
         </motion.div>
       </div>
 

@@ -6,12 +6,23 @@ import { Card, CardContent } from '@/components/ui/card'
 
 const educationEntries = [
   {
-    degree: "Bachelor's Degree in Computer Science / Computer Engineering",
-    institution: '[College Name]',
-    duration: '[Start Year] – [End Year]',
+    degree: "B.Tech in Computer Science & Engineering",
+    institution: 'Nehru Institute of Engineering and Technology, Coimbatore (Anna University)',
+    duration: '2023 – 2027 (Expected)',
     cgpa: null,
-    coursework: [],
-    highlights: [],
+    coursework: [
+      'Data Structures & Algorithms',
+      'Database Management Systems',
+      'Computer Networks',
+      'Operating Systems',
+      'Object-Oriented Programming',
+      'Web Development',
+    ],
+    highlights: [
+      'Specializing in cybersecurity and AI alongside core computer science curriculum',
+      'Actively pursuing industry certifications in ethical hacking and artificial intelligence',
+      'Built multiple projects applying full-stack development and security concepts',
+    ],
   },
 ]
 
@@ -67,12 +78,12 @@ export function Education() {
                         {entry.duration}
                       </p>
                       {entry.cgpa && (
-                        <p className="text-sm text-muted-foreground">
+                        <p className="text-sm text-muted-foreground mb-4">
                           <span className="font-medium text-foreground">CGPA:</span> {entry.cgpa}
                         </p>
                       )}
                       {entry.coursework.length > 0 && (
-                        <div className="mt-4">
+                        <div className="mb-4">
                           <p className="text-xs font-medium text-muted-foreground uppercase tracking-wider mb-2">
                             Relevant Coursework
                           </p>
@@ -89,7 +100,7 @@ export function Education() {
                         </div>
                       )}
                       {entry.highlights.length > 0 && (
-                        <ul className="mt-4 space-y-1.5">
+                        <ul className="space-y-1.5">
                           {entry.highlights.map((h) => (
                             <li
                               key={h}

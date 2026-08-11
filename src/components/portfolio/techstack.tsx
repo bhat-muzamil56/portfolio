@@ -13,22 +13,22 @@ const techStack = [
   {
     category: 'Frontend',
     icon: Layout,
-    items: ['HTML5', 'CSS3', 'JavaScript', 'Tailwind CSS', 'Next.js'],
+    items: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'Next.js', 'React'],
   },
   {
     category: 'Backend',
     icon: Server,
-    items: ['Python', 'Flask'],
+    items: ['Python', 'Flask', 'Node.js', 'Prisma'],
   },
   {
     category: 'Database',
     icon: Database,
-    items: ['SQL', 'SQLite'],
+    items: ['SQL', 'SQLite', 'PostgreSQL'],
   },
   {
     category: 'Cybersecurity',
     icon: Shield,
-    items: ['Kali Linux', 'Wireshark', 'Nmap', 'Burp Suite', 'OWASP'],
+    items: ['Kali Linux', 'Wireshark', 'Nmap', 'Vulnerability Assessment'],
   },
 ]
 

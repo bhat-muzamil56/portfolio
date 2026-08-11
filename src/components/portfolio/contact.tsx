@@ -17,7 +17,7 @@ import {
   FormMessage,
 } from '@/components/ui/form'
 import { Card, CardContent } from '@/components/ui/card'
-import { Mail, Phone, Send, CheckCircle2, Loader2, CircleDot, Github, Linkedin, MapPin } from 'lucide-react'
+import { Mail, Phone, Send, CheckCircle2, Loader2, CircleDot, Github, MapPin } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
 
 const contactSchema = z.object({
@@ -90,9 +90,8 @@ export function Contact() {
           </h2>
           <div className="w-16 h-1 bg-primary rounded-full" />
           <p className="text-muted-foreground mt-4 max-w-xl">
-            Have a project in mind or just want to say hi? I&apos;d love to hear
-            from you. Drop me a message and I&apos;ll get back to you as soon as
-            possible.
+            Have a project in mind or want to discuss an opportunity? I&apos;d love to hear
+            from you. Drop me a message and I&apos;ll get back to you as soon as possible.
           </p>
         </motion.div>
 
@@ -113,9 +112,12 @@ export function Contact() {
                   </div>
                   <div>
                     <h3 className="font-medium text-sm">Email</h3>
-                    <p className="text-sm text-muted-foreground mt-1">
+                    <a
+                      href="mailto:inanbhat56@gmail.com"
+                      className="text-sm text-muted-foreground mt-1 hover:text-primary transition-colors"
+                    >
                       inanbhat56@gmail.com
-                    </p>
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -124,9 +126,12 @@ export function Contact() {
                   </div>
                   <div>
                     <h3 className="font-medium text-sm">Phone</h3>
-                    <p className="text-sm text-muted-foreground mt-1">
+                    <a
+                      href="tel:+916005887024"
+                      className="text-sm text-muted-foreground mt-1 hover:text-primary transition-colors"
+                    >
                       +91 6005887024
-                    </p>
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -143,17 +148,6 @@ export function Contact() {
                     >
                       github.com/bhat-muzamil56
                     </a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                    <Linkedin className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="font-medium text-sm">LinkedIn</h3>
-                    <p className="text-sm text-muted-foreground mt-1">
-                      [LinkedIn Profile URL]
-                    </p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

@@ -8,7 +8,7 @@ const highlights = [
   {
     icon: Shield,
     title: 'Cybersecurity',
-    description: 'Skilled in ethical hacking, vulnerability assessment, network scanning with Wireshark & Nmap, and incident response.',
+    description: 'Skilled in ethical hacking, vulnerability assessment, network scanning with Wireshark & Nmap, and incident response methodologies.',
   },
   {
     icon: Brain,
@@ -18,7 +18,7 @@ const highlights = [
   {
     icon: Code2,
     title: 'Python Development',
-    description: 'Strong Python fundamentals with experience in data structures, API integration, secure coding, and backend development.',
+    description: 'Strong Python fundamentals with experience in data structures, API integration, secure coding practices, and backend development with Flask.',
   },
   {
     icon: GraduationCap,
@@ -76,7 +76,7 @@ export function About() {
 
             <div className="grid grid-cols-3 gap-4 pt-4">
               {[
-                { number: '8+', label: 'Certifications' },
+                { number: '6+', label: 'Certifications' },
                 { number: '2', label: 'Projects' },
                 { number: '1', label: 'Internship' },
               ].map((stat) => (

@@ -1,6 +1,6 @@
 'use client'
 
-import { Terminal, Github, Linkedin, Twitter } from 'lucide-react'
+import { Terminal, Github, Mail } from 'lucide-react'
 import { Separator } from '@/components/ui/separator'
 
 export function Footer() {
@@ -52,22 +52,22 @@ export function Footer() {
 
           {/* Social Links */}
           <div className="flex justify-end gap-3">
-            {[
-              { icon: Github, href: 'https://github.com/bhat-muzamil56', label: 'GitHub' },
-              { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-              { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
-            ].map(({ icon: Icon, href, label }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-md text-muted-foreground hover:text-primary hover:bg-accent transition-all"
-                aria-label={label}
-              >
-                <Icon className="w-4 h-4" />
-              </a>
-            ))}
+            <a
+              href="https://github.com/bhat-muzamil56"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2 rounded-md text-muted-foreground hover:text-primary hover:bg-accent transition-all"
+              aria-label="GitHub"
+            >
+              <Github className="w-4 h-4" />
+            </a>
+            <a
+              href="mailto:inanbhat56@gmail.com"
+              className="p-2 rounded-md text-muted-foreground hover:text-primary hover:bg-accent transition-all"
+              aria-label="Email"
+            >
+              <Mail className="w-4 h-4" />
+            </a>
           </div>
         </div>
 
@@ -75,10 +75,10 @@ export function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
           <p>
-            &copy; {currentYear} MUZAMIL ARSHID. All rights reserved.
+            &copy; {currentYear} Muzamil Arshid. All rights reserved.
           </p>
-          <p className="flex items-center gap-1">
-            Designed & Developed by Muzamil Arshid
+          <p>
+            Designed &amp; Developed by Muzamil Arshid
           </p>
         </div>
       </div>

@@ -15,19 +15,40 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MUZAMIL ARSHID | Cybersecurity & AI Portfolio",
+  title: "Muzamil Arshid | Cybersecurity & AI Portfolio",
   description:
-    "B.Tech CSE student passionate about cybersecurity, AI, and Python. Seeking entry-level opportunities in IT and cybersecurity.",
+    "B.Tech CSE student specializing in cybersecurity, AI, and Python development. Seeking internship and full-time opportunities in IT and cybersecurity.",
   keywords: [
+    "Muzamil Arshid",
     "Cybersecurity",
     "AI",
-    "Python",
+    "Python Developer",
     "Ethical Hacking",
     "Portfolio",
+    "Full-Stack Developer",
+    "Wireshark",
+    "Nmap",
+    "Next.js",
   ],
-  authors: [{ name: "MUZAMIL ARSHID" }],
-  icons: {
-    icon: "/logo.svg",
+  authors: [{ name: "Muzamil Arshid" }],
+  creator: "Muzamil Arshid",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    title: "Muzamil Arshid | Cybersecurity & AI Portfolio",
+    description:
+      "B.Tech CSE student specializing in cybersecurity, AI, and Python development. Seeking internship and full-time opportunities.",
+    siteName: "Muzamil Arshid Portfolio",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Muzamil Arshid | Cybersecurity & AI Portfolio",
+    description:
+      "B.Tech CSE student specializing in cybersecurity, AI, and Python development.",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 

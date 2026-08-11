@@ -49,7 +49,7 @@ const achievements = [
 
 export function Achievements() {
   return (
-    <section id="achievements" className="py-24 sm:py-32 bg-accent/30">
+    <section id="achievements" className="py-24 sm:py-32">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div

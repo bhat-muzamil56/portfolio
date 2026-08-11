@@ -32,6 +32,7 @@ const skillCategories: SkillCategory[] = [
       { name: 'JavaScript', icon: '⚡' },
       { name: 'TypeScript', icon: '🖥️' },
       { name: 'SQL', icon: '🗂️' },
+      { name: 'Flask', icon: '🪣' },
     ],
   },
   {

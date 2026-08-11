@@ -21,29 +21,19 @@ const projects: Project[] = [
     id: 'proj-1',
     title: 'Smart E-Learning Platform',
     description:
-      'A cloud-based e-learning platform designed to support students, teachers, and administrators with course management, learning resources, assessments, results, certificates, and notifications.',
+      'A cloud-based e-learning platform designed to support students, teachers, and administrators with course management, learning resources, assessments, results, certificates, and notifications. Integrates AI APIs for personalized learning assistance.',
     techStack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Prisma', 'Cloud Computing', 'AI APIs'],
-    githubUrl: '#',
-    liveUrl: '#',
+    githubUrl: 'https://github.com/bhat-muzamil56',
+    liveUrl: '',
     featured: true,
   },
   {
     id: 'proj-2',
-    title: 'Project 2',
+    title: 'Secure Password Manager',
     description:
-      'A brief description of the project will be added here. This is a placeholder card that can be easily edited later with real project details.',
-    techStack: ['Python', 'React', 'Placeholder'],
-    githubUrl: '#',
-    liveUrl: '',
-    featured: false,
-  },
-  {
-    id: 'proj-3',
-    title: 'Project 3',
-    description:
-      'A brief description of the project will be added here. This is a placeholder card that can be easily edited later with real project details.',
-    techStack: ['Placeholder', 'Placeholder', 'Placeholder'],
-    githubUrl: '#',
+      'A secure password manager application built with Python and Flask, featuring cryptographic encryption for credential storage, user authentication, and a clean interface for managing passwords safely.',
+    techStack: ['Python', 'Flask', 'Cryptography', 'SQL'],
+    githubUrl: 'https://github.com/bhat-muzamil56',
     liveUrl: '',
     featured: false,
   },
@@ -142,7 +132,7 @@ export function Projects() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6 max-w-4xl">
           {projects.map((project, i) => (
             <ProjectCard key={project.id} project={project} index={i} />
           ))}
