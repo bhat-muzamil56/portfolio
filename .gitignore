@@ -1,47 +1,60 @@
-# dependencies
-node_modules
+# Dependencies
+node_modules/
 /.pnp
 .pnp.*
+.yarn/
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# next.js
-/.next/
+# Next.js
+.next/
 /out/
 
-# production
+# Production
 /build
 
-# misc
+# Misc
 .DS_Store
 *.pem
+Thumbs.db
 
-# debug logs
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
-.yarn-error.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
 
-# env files
+# Environment files (contain secrets)
 .env
 .env.local
 .env.production
 !.env.example
 
-# database
-db/*.db
-db/*.db-journal
+# Database files
+prisma/db/*.db
+prisma/db/*.db-journal
 
-# vercel
+# Vercel
 .vercel
 
-# typescript
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
 
-# local dev
-local-*
-*.log
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Skills directory (development only)
-/skills/
-
-# Upload directory (contains personal files)
+# Upload directory (personal files, not for repo)
 /upload/
+
+# Download directory (generated exports)
+/download/
+
+# Worklog (internal development log)
+/worklog.md
