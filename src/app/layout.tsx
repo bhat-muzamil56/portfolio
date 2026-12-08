@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Muzamil Arshid | Cybersecurity & AI Portfolio",
   description:
-    "B.Tech CSE student specializing in cybersecurity, AI, and Python development. Seeking internship and full-time opportunities in IT and cybersecurity.",
+    "B.E. CSE student specializing in cybersecurity, AI, and Python development. Seeking internship and full-time opportunities in IT and cybersecurity.",
   keywords: [
     "Muzamil Arshid",
     "Cybersecurity",
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Muzamil Arshid | Cybersecurity & AI Portfolio",
     description:
-      "B.Tech CSE student specializing in cybersecurity, AI, and Python development. Seeking internship and full-time opportunities.",
+      "B.E. CSE student specializing in cybersecurity, AI, and Python development. Seeking internship and full-time opportunities.",
     siteName: "Muzamil Arshid Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Muzamil Arshid | Cybersecurity & AI Portfolio",
     description:
-      "B.Tech CSE student specializing in cybersecurity, AI, and Python development.",
+      "B.E. CSE student specializing in cybersecurity, AI, and Python development.",
   },
   robots: {
     index: true,

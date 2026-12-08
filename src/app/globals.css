@@ -170,3 +170,74 @@ html {
 .dark ::selection {
   background: oklch(0.68 0.18 260 / 40%);
 }
+
+/* =========================================
+   PREMIUM PORTFOLIO GLOBAL POLISH
+   ========================================= */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* Orange text selection */
+
+::selection {
+  background: rgba(249, 115, 22, 0.35);
+  color: #ffffff;
+}
+
+/* Premium scrollbar */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #f97316,
+    #9a3412
+  );
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fb923c;
+}
+
+/* Keyboard accessibility */
+
+:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 4px;
+}
+
+/* Mobile optimization */
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,3 +1,4 @@
+
 # Dependencies
 node_modules/
 /.pnp
@@ -15,7 +16,7 @@ node_modules/
 # Production
 /build
 
-# Misc
+# Miscellaneous
 .DS_Store
 *.pem
 Thumbs.db
@@ -27,18 +28,19 @@ yarn-error.log*
 .pnpm-debug.log*
 *.log
 
-# Environment files (contain secrets)
+# Environment files and secrets
 .env
-.env.local
-.env.production
+.env.*
 !.env.example
 
 # Database files
 prisma/db/*.db
 prisma/db/*.db-journal
+*.db
+*.db-journal
 
 # Vercel
-.vercel
+.vercel/
 
 # TypeScript
 *.tsbuildinfo
@@ -50,11 +52,19 @@ next-env.d.ts
 *.swp
 *.swo
 
-# Upload directory (personal files, not for repo)
+# Personal uploads
 /upload/
 
-# Download directory (generated exports)
+# Generated exports
 /download/
 
-# Worklog (internal development log)
+# Internal development logs
 /worklog.md
+
+# Development backup files
+*.backup.txt
+*.before-*.txt
+*-backup.txt
+*.bak
+*.backup
+*.old
